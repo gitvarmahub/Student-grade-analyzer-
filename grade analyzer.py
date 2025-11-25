@@ -1,0 +1,11 @@
+marks = [78, 56, 89, 92, 67, 45, 99, 58]
+Total = sum(marks)
+Average = Total / len(marks)
+Highest = max(marks)
+Passed = len([m for m in marks if m >= 50])
+Failed = len([m for m in marks if m < 50])
+print("Total Marks:", Total)
+print("Average:", Average)
+print("Highest Score:", Highest)
+print("Passed:", Passed)
+print("Failed:", Failed)
